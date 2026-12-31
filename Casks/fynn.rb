@@ -1,6 +1,6 @@
 cask "fynn" do
-  version "1.70.0"
-  sha256 "4bde0955fd53d32b2a0689c58695d164f16ad3733bcb8015c8cd202e507a54a4"
+  version "1.71.0"
+  sha256 "e4a20c14429c54c0bce29aff07772958aaeeaded78bf15d4d30bca9aa3759fb9"
 
   # Immutable, versioned key. Never point this at the "latest" pointer object
   # (desktop/Fynn.pkg) — its bytes change on every release and the pinned
